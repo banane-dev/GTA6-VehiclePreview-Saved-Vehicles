@@ -2,8 +2,8 @@
 LANGUAGE 0x09, 0x01
 VEHICLE_NOTICES RCDATA "NOTICES.txt"
 1 VERSIONINFO
- FILEVERSION 1,0,0,0
- PRODUCTVERSION 1,0,0,0
+ FILEVERSION 1,0,1,0
+ PRODUCTVERSION 1,0,1,0
  FILEFLAGSMASK 0x3fL
  FILEFLAGS 0
  FILEOS VOS_NT_WINDOWS32
@@ -15,11 +15,11 @@ BEGIN
         BLOCK "040904b0"
         BEGIN
             VALUE "FileDescription", "VehiclePreview for GTA VI 1.0.2.1 / ViceHook\0"
-            VALUE "FileVersion", "1.0\0"
+            VALUE "FileVersion", "1.0.1\0"
             VALUE "InternalName", "VehiclePreview\0"
             VALUE "OriginalFilename", "VehiclePreview.asi\0"
             VALUE "ProductName", "VehiclePreview\0"
-            VALUE "ProductVersion", "1.0\0"
+            VALUE "ProductVersion", "1.0.1\0"
         END
     END
     BLOCK "VarFileInfo"

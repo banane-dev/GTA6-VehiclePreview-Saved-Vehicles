@@ -209,9 +209,15 @@ struct Photos {
         }
         if (car.id!=record || model!=car.model) {
             model=car.model; record=car.id; custom=-1;
-            const auto file=s.photos/photoName(car);
+            const auto name=photoName(car);
             std::error_code ec;
-            if (fs::is_regular_file(file,ec)) custom=hook.texture(asUtf8(file).c_str());
+            for (const auto* folder:{&s.photos,&s.legacyPhotos}) {
+                if (folder->empty()) continue;
+                const auto file=*folder/name;
+                if (!fs::is_regular_file(file,ec)) continue;
+                custom=hook.texture(asUtf8(file).c_str());
+                break;
+            }
             if (custom<0 && car.valid() && !s.cache.empty()) {
                 const auto key=std::pair{car.id,car.model};
                 if (auto t=garage.find(key); t!=garage.end()) custom=t->second;

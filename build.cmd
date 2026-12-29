@@ -8,7 +8,8 @@ set "MHLIB=build\buffer.obj build\hook.obj build\trampoline.obj build\hde64.obj"
 python tools\locales.py || exit /b 1
 rc.exe /nologo /fo build\version.res src\version.rc || exit /b 1
 cl %CXX% /c src\car_photo.cpp || exit /b 1
-cl %CXX% /LD src\plugin.cpp build\car_photo.obj build\ttpf.obj %MHLIB% build\version.res user32.lib /link /IMPLIB:build\VehiclePreview.lib /OUT:build\VehiclePreview.asi %LFLAGS% || exit /b 1
+lib /nologo /machine:x64 /def:src\vicehook.def /out:build\host_api.lib || exit /b 1
+cl %CXX% /LD src\plugin.cpp build\host_api.lib build\car_photo.obj build\ttpf.obj %MHLIB% build\version.res user32.lib /link /IMPLIB:build\VehiclePreview.lib /OUT:build\VehiclePreview.asi %LFLAGS% || exit /b 1
 cl %CXX% tests\check.cpp build\ttpf.obj /Fe:build\check.exe /link %LFLAGS% || exit /b 1
 build\check.exe || exit /b 1
 cl %CXX% tests\native.cpp %MHLIB% /Fe:build\native.exe /link %LFLAGS% || exit /b 1

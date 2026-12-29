@@ -1,6 +1,6 @@
 # VehiclePreview languages
 
-With the game closed, put `VehiclePreview.ini` and the entire `Localization\VehiclePreview` folder next to `VehiclePreview.asi` in VODKA's `mods` folder. Edit the existing section of the INI and restart the game. For example, to select French, use
+With the game closed, put `VehiclePreview.ini` and the entire `Localization\VehiclePreview` folder next to `VehiclePreview.asi`. Edit the existing section of the INI and restart the game. For example, to select French, use
 
 ```ini
 [VehiclePreview]
@@ -23,7 +23,7 @@ Language=fr
 
 ## Personal translations
 
-1. Copy `mods\Localization\VehiclePreview\en.ini` to a new name in the same folder, such as `nl.ini`. Use up to 32 letters, digits and hyphens. Reserve `Auto` for detection.
+1. Copy `Localization\VehiclePreview\en.ini` to a new name in the same folder, such as `nl.ini`. Use up to 32 letters, digits and hyphens. Reserve `Auto` for detection.
 2. Keep `[Text]`, the keys and each named field such as `{saved}` or `{left}`. Translate only the value after `=`. Each field must appear exactly once. Keep key names, controls and file names intact.
 3. Save as UTF-8, one entry per line, up to 64 KiB per file. Keep `Sale` within 96 UTF-8 bytes and the other values within 191. Avoid extra braces, control characters, `~`, `<` and `>`.
 4. Set `Language=nl` in `VehiclePreview.ini`. Restart the game.

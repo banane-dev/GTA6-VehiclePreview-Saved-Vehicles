@@ -261,7 +261,9 @@ void verifyConfig() {
 }
 void verifyPersonalPhoto() {
     struct Hook {
+        std::string source;
         int texture(const char* path) {
+            source=path;
             return std::string_view(path).ends_with("2DA4F125-9132B1FA6B156C7C.png") ? 0 : -1;
         }
         void log(const char*) {}
@@ -276,6 +278,17 @@ void verifyPersonalPhoto() {
     Photos photos;
     auto p=photos.select(s,car,*model,20,stub);
     CHECK(p.personal && p.id==0 && p.state==ImageState::available);
+    s.legacyPhotos=s.photos;
+    s.photos=fs::absolute(L"build/test-ini/plugins/VehiclePreview/Photos");
+    fs::create_directories(s.photos);
+    fs::remove(s.photos/photoName(car));
+    photos.hide();
+    p=photos.select(s,car,*model,20,stub);
+    CHECK(p.personal && stub.source==asUtf8(s.legacyPhotos/photoName(car)));
+    std::ofstream(s.photos/photoName(car)) << "new fixture";
+    photos.hide();
+    p=photos.select(s,car,*model,20,stub);
+    CHECK(p.personal && stub.source==asUtf8(s.photos/photoName(car)));
     car.id=rider;
     p=photos.select(s,car,*model,40,stub);
     CHECK(!p.personal && p.id<0);

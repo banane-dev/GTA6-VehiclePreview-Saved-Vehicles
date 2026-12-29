@@ -28,13 +28,6 @@ inline fs::path environment(const wchar_t* name) {
     value.resize(n);
     return value;
 }
-inline fs::path moduleFolder(HMODULE module) {
-    std::wstring path(32768,L'\0');
-    DWORD n=GetModuleFileNameW(module,path.data(),static_cast<DWORD>(path.size()));
-    if (!n || n>=path.size()) return {};
-    path.resize(n);
-    return fs::path(path).parent_path();
-}
 inline fs::path launcherDir(const fs::path& config) {
     std::ifstream input(config,std::ios::binary);
     if (!input) return {};
@@ -67,7 +60,7 @@ struct Settings {
     bool picture=true;
     bool garagePhotos=true;
     bool inspection=true;
-    fs::path store, cache, photos;
+    fs::path store, cache, photos, legacyPhotos;
     void read(const fs::path& mods) {
         const auto ini=mods/L"VehiclePreview.ini";
         auto field=[&](const wchar_t* key){
@@ -108,6 +101,12 @@ struct Settings {
         const auto local=environment(L"LOCALAPPDATA");
         if (local.is_absolute()) cache=local/L"VehiclePreview"/L"1.0.2.1";
         photos=mods/L"VehiclePreview"/L"Photos";
+        // V1.0 looked up personal PNGs beside the provider. Keep them
+        // discoverable on split installs, without moving or copying files.
+        legacyPhotos.clear();
+        const fs::path previous=modhost::folder(modhost::modulePath(GetModuleHandleW(L"ViceHook.dll")));
+        if (previous.is_absolute() && previous.lexically_normal()!=mods.lexically_normal())
+            legacyPhotos=previous/L"VehiclePreview"/L"Photos";
     }
 };
 } // namespace vp

@@ -6,6 +6,7 @@
 #define NOMINMAX
 #endif
 #include <windows.h>
+#include "mod_host.hpp"
 #include <algorithm>
 #include <array>
 #include <cstdint>
@@ -57,18 +58,6 @@ inline Str autoTag(uint32_t id) {
     return "en";
 }
 
-// ViceHook can load an ASI from a temporary copy. Its own DLL stays in mods.
-inline HMODULE persistentModule(HMODULE self) {
-    const auto loader=GetModuleHandleW(L"ViceHook.dll");
-    return loader ? loader : self;
-}
-inline std::wstring iniPath(const wchar_t* mod) {
-    std::wstring file(32768,L'\0');
-    const auto n=GetModuleFileNameW(persistentModule(nullptr),file.data(),static_cast<DWORD>(file.size()));
-    if (!n || n>=file.size()) return {};
-    file.resize(n);
-    return file.substr(0,file.find_last_of(L"\\/")+1)+mod+L".ini";
-}
 inline std::string normalize(std::wstring_view raw) {
     if (raw.empty()) return {}; // Auto
     if (raw.size()>32) return "en";

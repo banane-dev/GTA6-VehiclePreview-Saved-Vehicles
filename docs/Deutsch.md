@@ -1,6 +1,6 @@
 # VehiclePreview · Gespeicherte Fahrzeuge in GTA VI
 
-[**Version 1.0 herunterladen (ZIP)**](https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/releases/download/v1.0/VehiclePreview-1.0-VODKA.zip) · [Nur ASI](https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/releases/download/v1.0/VehiclePreview.asi) · [Versionshinweise](https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/releases/tag/v1.0)
+[**Version 1.0.1 herunterladen (ZIP)**](https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/releases/download/v1.0.1/VehiclePreview-1.0.1-VODKA.zip) · [Nur ASI](https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/releases/download/v1.0.1/VehiclePreview.asi) · [Versionshinweise](https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/releases/tag/v1.0.1)
 
 [Spielbilder](#spielbilder) · [Installation](#installation) · [Einstellungen](#einstellungen) · [Bedienung](#bedienung) · [English](../README.md) · [Français](Francais.md)
 
@@ -11,7 +11,7 @@
 > [!TIP]
 > **Öffne zuerst Scooter Bros.** Bleib stehen, öffne auf dem Handy die Fahrzeugliste und lass einen gespeicherten Wagen etwa eine halbe Sekunde markiert. Lass die Liste bis zum Ende der Fotoserie offen. Die Mod fotografiert die passenden Fahrzeuge mit fehlendem oder veraltetem Bild automatisch. Du musst sie nicht einzeln auswählen. Die Werkstatt zeigt die vorhandenen Fotos.
 >
-> **Automatische Fotos abschalten** kannst du mit `PreviewCamera=0` in `mods\VehiclePreview.ini`. Für **Leistungswerte ohne Aufnahme und Fotorahmen** wähle `GaragePhotos=0`. [Alle Fotoeinstellungen](#einstellungen)
+> **Automatische Fotos abschalten** kannst du mit `PreviewCamera=0` in `VehiclePreview.ini`. Für **Leistungswerte ohne Aufnahme und Fotorahmen** wähle `GaragePhotos=0`. [Alle Fotoeinstellungen](#einstellungen)
 
 ## Spielbilder
 
@@ -25,11 +25,15 @@
 
 ## Installation
 
-Ausgelegt für **GTA VI 1.0.2.1** unter Windows x64, Build **1794606036**. Die Mod prüft den Build beim Start. Die Referenzumgebung nutzt **VODKA 0.9.2** und **ViceHook 0.3.4** mit separatem Overlay. Neue Fotos setzen die Windows-Fensteraufnahme voraus. Eine weitere Gameplay-Mod ist nicht erforderlich.
+**GTA VI Story-Modus 1.0.2.1** für Windows x64 (Build 1794606036). Nur Einzelspieler. Verwende genau eine ViceHook-Variante. Aktiviere das Overlay. Neue Fotos erfordern die Windows-Fensteraufnahme.
 
-1. Spiel schließen und **VehiclePreview-1.0-VODKA.zip** entpacken.
-2. Im `mods`-Ordner des VODKA-Profils `VehiclePreview.asi`, `VehiclePreview.ini` und `Localization\VehiclePreview` neben `ViceHook.dll` ablegen. Die Sprachordner zusammenführen und Dateien anderer Mods erhalten.
-3. Native Mods und ViceHook aktivieren. Bei Bedarf vor dem Start die [Fotoeinstellungen](#einstellungen) ändern. Im Story-Modus von GTA 6 mit Jason oder Lucia **Scooter Bros** öffnen. Nach einem Abbruch die Fahrzeugliste erneut öffnen, um fehlende Bilder nachzuholen.
+1. Schließe das Spiel und entpacke die ZIP-Datei.
+2. Kopiere `VehiclePreview.asi`, `VehiclePreview.ini` und `Localization\VehiclePreview` zusammen in **einen** Ordner.
+   - **VISE mit ViceHook-Brücke** — nutze `plugins` neben der EXE des Runners. Das gilt auch für VODKA Continued mit VISE. Bei LarpMoreBetter ist es meist `bin\plugins`.
+   - **Eigenständiges ViceHook** bei VODKA, larp oder einem kompatiblen Runner — aktiviere native Mods und nutze den aktiven `mods`-Ordner mit `ViceHook.dll`.
+3. Behalte beim Update deine INI. Führe die Localization-Ordner zusammen. Starte das Spiel neu und lade den Story-Modus. Bleib stehen und markiere bei Scooter Bros ein gespeichertes Fahrzeug für eine halbe Sekunde. Lass die Liste bis zum Ende geöffnet. Öffne sie für fehlende Fotos erneut.
+
+**Ladefehler 1114 oder 126?** Prüfe, ob der gewählte Loader ViceHook bereitstellt und die ASI nur einmal installiert ist. Prüfe nach dem Neustart `Vise.log` bei VISE oder `ViceHook.log` bei eigenständigem ViceHook.
 
 Die **einzelne ASI** ist identisch mit der im ZIP. Zum Aktualisieren lässt sich die ASI separat ersetzen. Ohne INI verwendet die Mod Standardwerte und legt keine Datei an. Englisch und Deutsch sind eingebaut. Die INI und alle [18 Sprachdateien](LOCALIZATION.md) liegen im ZIP.
 
@@ -52,7 +56,7 @@ Liegen in dieser Sitzung vollständige Messwerte für dasselbe Modell und diesel
 
 ## Einstellungen
 
-Schließe das Spiel. Ändere in `mods\VehiclePreview.ini` unter `[VehiclePreview]` die vorhandenen Zeilen und starte das Spiel neu. **Mit diesen Standardwerten läuft die Fotoserie automatisch.** Lass die Liste geöffnet, bis die Fortschrittsanzeige verschwindet. Sind alle Aufnahmen aktuell, bleibt die Fahrzeugliste sichtbar.
+Schließe das Spiel. Ändere in `VehiclePreview.ini` unter `[VehiclePreview]` die vorhandenen Zeilen und starte das Spiel neu. **Mit diesen Standardwerten läuft die Fotoserie automatisch.** Lass die Liste geöffnet, bis die Fortschrittsanzeige verschwindet. Sind alle Aufnahmen aktuell, bleibt die Fahrzeugliste sichtbar.
 
 ```ini
 [VehiclePreview]
@@ -90,9 +94,9 @@ Windows kann während der Aufnahme das aktive Spielfenster umranden. Das Lesen d
 
 ## Hilfe und Deinstallation
 
-- **Keine Anzeige** – In `mods\ViceHook.log` nach `VehiclePreview 1.0: active for Story Mode.` und `native stat_info_panel ready` suchen. Andere Mods, die dasselbe Feld verändern, können stören.
+- **Keine Anzeige** – In `Vise.log` oder `ViceHook.log` nach `VehiclePreview 1.0.1: active for Story Mode.` und `native stat_info_panel ready` suchen. Andere Mods, die dasselbe Feld verändern, können stören.
 - **Kein Bild** – Fotos einblenden, die Liste in Scooter Bros erneut öffnen und das Spiel im Vordergrund lassen. `album complete` meldet die Anzahl gespeicherter Bilder. `verified GTA photo shown` meldet ein passendes angezeigtes Foto.
-- **Entfernen** – Spiel schließen und nur `VehiclePreview.asi`, `VehiclePreview.ini` und `Localization\VehiclePreview` aus `mods` entfernen. Der lokale Cache bleibt erhalten. Eigene Aufnahmen und persönliche Bilder in `mods\VehiclePreview\Photos` vor einer optionalen Bereinigung sichern.
+- **Entfernen** – Spiel schließen und nur `VehiclePreview.asi`, `VehiclePreview.ini` und `Localization\VehiclePreview` aus `mods` entfernen. Der lokale Cache bleibt erhalten. Eigene Aufnahmen und persönliche Bilder in `VehiclePreview\Photos` vor einer optionalen Bereinigung sichern.
 
 Die drei Screenshots zeigen VehiclePreview im Story-Modus. Das Spiel zeichnet die Werte und Symbole. ViceHook ergänzt Foto, Fortschrittsanzeige und farbige Differenzen in der kompakten Ansicht. Titelbild und Anleitung kombinieren Spielaufnahmen mit KI-generierten Symbolen.
 

@@ -10,7 +10,6 @@ static PictureWindow thumbnail{};
 static LivePreview liveView{};
 static ui::NativePreview nativePanel{};
 static ink::Accent scoreColor{};
-static HMODULE self{};
 static Settings settings{};
 static Reader reader{};
 static Photos photos{};
@@ -235,10 +234,12 @@ static void script() {
         if (!compatible()) api.log("VehiclePreview: requires GTA VI 1.0.2.1 (1794606036).");
         else if (!native::supported(api)) api.log("VehiclePreview: missing read-only game functions.");
         else {
-            settings.read(moduleFolder(l10n::persistentModule(self)));
+            const fs::path directory=modhost::directory(L"VehiclePreview");
+            if (!directory.is_absolute()) throw std::runtime_error("plugin directory unavailable");
+            settings.read(directory);
             const auto& opt=settings.hud;
             active=opt.phone || opt.service || opt.rename || opt.workshop;
-            api.log(active ? "VehiclePreview 1.0: active for Story Mode." : "VehiclePreview: disabled in INI.");
+            api.log(active ? "VehiclePreview 1.0.1: active for Story Mode." : "VehiclePreview: disabled in INI.");
             if (active) camera.init(api,settings);
             canRecord=active && settings.picture && settings.garagePhotos && !settings.cache.empty() && photo::supports(api);
             if (canRecord) api.log("VehiclePreview: garage photo cache enabled. Ctrl+O for a manual retake.");
@@ -270,8 +271,7 @@ static void script() {
 
 BOOL APIENTRY DllMain(HMODULE module,DWORD reason,LPVOID terminating) {
     if (reason==DLL_PROCESS_ATTACH) {
-        if (!vp::api.connect()) return FALSE;
-        vp::self=module;
+        if (!vp::api.connect() || !modhost::sameProvider(vp::api.reg)) return FALSE;
         vp::api.reg(module,vp::script);
         decltype(vp::api.reg) onUnload{};
         if (vp::Hook::load(GetModuleHandleW(L"ViceHook.dll"),"unloadHandlerRegister",onUnload))

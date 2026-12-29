@@ -5,7 +5,7 @@ Use Windows x64, Visual Studio 2022 with the C++ x64 toolset, the Windows SDK wi
 | Command | Result |
 |---|---|
 | `build.cmd` | Compiles the ASI, runs offline tests, then stages the plugin, INI and 18 language files in `dist\mods`. |
-| `release.cmd` | Runs that build, then writes `VehiclePreview-1.0-VODKA.zip`, `VehiclePreview.asi` and `SHA256SUMS.txt` under `dist`. |
+| `release.cmd` | Runs that build, then writes `VehiclePreview-1.0.1-VODKA.zip`, `VehiclePreview.asi` and `SHA256SUMS.txt` under `dist`. |
 | `test-capture.cmd` | Rebuilds and runs the optional Windows Graphics Capture test against its own test window. Requires an interactive Windows desktop with capture support. |
 | `test-pictures.cmd "X:\Game\data\ttdb\ui\ttdb_ui.ttpf"` | Optional legacy catalog check against your own local UI archive. Use the actual path on your machine. Keep all generated images local. |
 

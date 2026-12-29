@@ -1,24 +1,33 @@
-VehiclePreview 1.0 | Saved Vehicle Photos & Stats
+VehiclePreview 1.0.1 | Saved Vehicle Photos & Stats
 GTA VI Story Mode • Windows x64 • 1.0.2.1 (build 1794606036)
 by banane-dev
 
 ENGLISH
 
-Requires VODKA with native mods enabled and ViceHook. Reference setup
-VODKA 0.9.2 with ViceHook 0.3.4 and its separate overlay. Single-player only.
-Windows Graphics Capture is required for new photos.
+GTA VI Story Mode 1.0.2.1 on Windows x64 (build 1794606036). Single-player only.
+Use one ViceHook provider. Enable the overlay. New photos require Windows
+Graphics Capture.
 
-1. Close the game. Open the mods folder of your VODKA profile.
-2. Place the following files and folder beside the existing ViceHook.dll.
+Close the game and extract the ZIP.
 
-   mods\VehiclePreview.asi
-   mods\VehiclePreview.ini
-   mods\Localization\VehiclePreview\*.ini
+Copy VehiclePreview.asi, VehiclePreview.ini and Localization\VehiclePreview
+together into one folder.
 
-   Merge Localization with your existing folder. Keep other mods and custom
-   files. If your INI and languages are current, update just the ASI.
-3. Enable native mods and ViceHook. Adjust the photo settings below if needed,
-   then start Story Mode.
+VISE with its ViceHook bridge — use plugins beside the runner EXE. This includes
+VODKA Continued with VISE. LarpMoreBetter usually uses bin\plugins.
+
+Standalone ViceHook on VODKA, larp or another compatible runner — enable native
+mods and use the active mods folder containing ViceHook.dll.
+
+Keep your existing INI when updating. Merge the Localization folders.
+
+Load error 1114 or 126? Check that the selected loader provides ViceHook and
+that there is only one copy of this ASI. Check Vise.log for VISE or ViceHook.log
+for standalone ViceHook after restarting.
+
+Restart the game and load Story Mode. Stop moving and highlight a saved vehicle
+in Scooter Bros for half a second. Keep the list open until the session ends.
+Reopen it to retry missing photos.
 
 FIRST PHOTOS
 Stop moving. Open Scooter Bros on your phone and leave a saved car highlighted
@@ -28,7 +37,7 @@ one. Reopen the list to retry. The workshop only shows existing photos under
 Stored Vehicles and uses its own page controls.
 
 PHOTO SETTINGS
-Close the game. In mods\VehiclePreview.ini under [VehiclePreview], edit the
+Close the game. In VehiclePreview.ini under [VehiclePreview], edit the
 existing line for the option you want, then restart. Starting from defaults,
 choose one of the following. Your saved photos stay on this PC.
 
@@ -52,16 +61,30 @@ copy and may briefly change game time and weather, then restore them.
 
 DEUTSCH
 
-Für den Einzelspieler mit VODKA und ViceHook. Die Referenzumgebung nutzt
-VODKA 0.9.2 und ViceHook 0.3.4 mit separatem Overlay. Neue Fotos setzen
-die Windows-Fensteraufnahme voraus.
+GTA VI Story-Modus 1.0.2.1 für Windows x64 (Build 1794606036). Nur
+Einzelspieler. Verwende genau eine ViceHook-Variante. Aktiviere das Overlay.
+Neue Fotos erfordern die Windows-Fensteraufnahme.
 
-1. Spiel schließen. Den mods-Ordner des VODKA-Profils öffnen.
-2. VehiclePreview.asi, VehiclePreview.ini und Localization\VehiclePreview
-   neben ViceHook.dll ablegen. Die Ordnerstruktur oben beibehalten.
-   Andere Mods und eigene Einstellungen beim Zusammenführen erhalten.
-3. Native Mods und ViceHook aktivieren. Bei Bedarf die Fotoeinstellungen
-   unten anpassen und dann den Story-Modus starten.
+Schließe das Spiel und entpacke die ZIP-Datei.
+
+Kopiere VehiclePreview.asi, VehiclePreview.ini und Localization\VehiclePreview
+zusammen in einen Ordner.
+
+VISE mit ViceHook-Brücke — nutze plugins neben der EXE des Runners. Das gilt
+auch für VODKA Continued mit VISE. Bei LarpMoreBetter ist es meist bin\plugins.
+
+Eigenständiges ViceHook bei VODKA, larp oder einem kompatiblen Runner —
+aktiviere native Mods und nutze den aktiven mods-Ordner mit ViceHook.dll.
+
+Behalte beim Update deine INI. Führe die Localization-Ordner zusammen.
+
+Ladefehler 1114 oder 126? Prüfe, ob der gewählte Loader ViceHook bereitstellt
+und die ASI nur einmal installiert ist. Prüfe nach dem Neustart Vise.log bei
+VISE oder ViceHook.log bei eigenständigem ViceHook.
+
+Starte das Spiel neu und lade den Story-Modus. Bleib stehen und markiere bei
+Scooter Bros ein gespeichertes Fahrzeug für eine halbe Sekunde. Lass die Liste
+bis zum Ende geöffnet. Öffne sie für fehlende Fotos erneut.
 
 ERSTE FOTOS
 Im Story-Modus stehen bleiben. Auf dem Handy Scooter Bros öffnen und ein
@@ -72,7 +95,7 @@ Bei fehlenden Fotos die Liste erneut öffnen. Die Werkstatt zeigt vorhandene
 Fotos und verwendet ihre eigenen Tasten für den Seitenwechsel.
 
 FOTOEINSTELLUNGEN
-Spiel schließen. In mods\VehiclePreview.ini unter [VehiclePreview] die
+Spiel schließen. In VehiclePreview.ini unter [VehiclePreview] die
 passende Zeile ändern und das Spiel neu starten. Ausgehend vom Standard
 genügt jeweils eine Änderung. Gespeicherte Fotos bleiben auf dem PC.
 
@@ -97,16 +120,32 @@ Uhrzeit und Wetter können sich kurz ändern und werden danach zurückgesetzt.
 
 FRANÇAIS
 
-Mode Histoire uniquement. La configuration de référence utilise VODKA 0.9.2
-et ViceHook 0.3.4 avec sa surcouche séparée. Les nouvelles photos nécessitent
-la capture de fenêtre de Windows.
+GTA VI en mode Histoire 1.0.2.1 sous Windows x64 (build 1794606036). Mode solo
+uniquement. Utilisez une seule version de ViceHook. Activez la surcouche. Les
+nouvelles photos nécessitent la capture de fenêtre de Windows.
 
-1. Fermez le jeu et ouvrez le dossier mods de votre profil VODKA.
-2. Placez VehiclePreview.asi, VehiclePreview.ini et Localization\VehiclePreview
-   à côté de ViceHook.dll, selon l’arborescence ci-dessus. Conservez les
-   fichiers des autres mods et vos réglages personnels.
-3. Activez les mods natifs et ViceHook. Si besoin, réglez les photos
-   ci-dessous avant de lancer le jeu.
+Fermez le jeu et décompressez le ZIP.
+
+Copiez VehiclePreview.asi, VehiclePreview.ini et Localization\VehiclePreview
+dans un seul dossier.
+
+VISE avec son interface ViceHook — utilisez plugins à côté de l’exécutable, y
+compris sur VODKA Continued avec VISE. Sur LarpMoreBetter, il s’agit
+généralement de bin\plugins.
+
+ViceHook autonome sur VODKA, larp ou un autre environnement compatible — activez
+les mods natifs et utilisez le dossier mods actif contenant ViceHook.dll.
+
+Conservez votre fichier INI lors des mises à jour. Fusionnez les dossiers
+Localization.
+
+Erreur 1114 ou 126 ? Vérifiez que le chargeur fournit ViceHook et qu’il existe
+une seule copie de ce fichier ASI. Après redémarrage, consultez Vise.log pour
+VISE ou ViceHook.log pour ViceHook autonome.
+
+Relancez le jeu en mode Histoire. À l’arrêt, sélectionnez un véhicule enregistré
+dans Scooter Bros pendant une demi-seconde. Laissez la liste ouverte jusqu’à la
+fin. Rouvrez-la si des photos manquent.
 
 PREMIÈRES PHOTOS
 En mode Histoire, restez immobile. Ouvrez Scooter Bros sur le téléphone et
@@ -117,7 +156,7 @@ photos manquent. L’atelier affiche les photos existantes et conserve ses
 commandes pour changer de page.
 
 RÉGLAGES DES PHOTOS
-Fermez le jeu. Dans la section [VehiclePreview] de mods\VehiclePreview.ini,
+Fermez le jeu. Dans la section [VehiclePreview] de VehiclePreview.ini,
 modifiez la ligne voulue puis relancez le jeu. Avec les réglages par défaut,
 un seul changement suffit. Les photos enregistrées restent sur ce PC.
 

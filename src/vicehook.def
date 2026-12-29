@@ -1,0 +1,3 @@
+LIBRARY ViceHook.dll
+EXPORTS
+    scriptRegister
