@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.jpg binary
+*.png binary
+*.asi binary
+# Keep embedded notices, configuration files and vendored sources byte-exact.
+NOTICES.txt -text
+*.ini -text
+third_party/** -text

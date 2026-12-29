@@ -1,0 +1,152 @@
+VehiclePreview 1.0 | Saved Vehicle Photos & Stats
+GTA VI Story Mode • Windows x64 • 1.0.2.1 (build 1794606036)
+by banane-dev
+
+ENGLISH
+
+Requires VODKA with native mods enabled and ViceHook. Reference setup
+VODKA 0.9.2 with ViceHook 0.3.4 and its separate overlay. Single-player only.
+Windows Graphics Capture is required for new photos.
+
+1. Close the game. Open the mods folder of your VODKA profile.
+2. Place the following files and folder beside the existing ViceHook.dll.
+
+   mods\VehiclePreview.asi
+   mods\VehiclePreview.ini
+   mods\Localization\VehiclePreview\*.ini
+
+   Merge Localization with your existing folder. Keep other mods and custom
+   files. If your INI and languages are current, update just the ASI.
+3. Enable native mods and ViceHook. Adjust the photo settings below if needed,
+   then start Story Mode.
+
+FIRST PHOTOS
+Stop moving. Open Scooter Bros on your phone and leave a saved car highlighted
+for about half a second. Keep the vehicle list open until the session ends.
+The mod only queues missing or changed cars. You do not need to select each
+one. Reopen the list to retry. The workshop only shows existing photos under
+Stored Vehicles and uses its own page controls.
+
+PHOTO SETTINGS
+Close the game. In mods\VehiclePreview.ini under [VehiclePreview], edit the
+existing line for the option you want, then restart. Starting from defaults,
+choose one of the following. Your saved photos stay on this PC.
+
+PreviewCamera=0  No automatic photos. Keep saved photos and manual Ctrl + O.
+GaragePhotos=0   Stop all capture and hide the native photo frame. Keep stats.
+Picture=0        Stop all capture. Use O / L3 to show saved photos on demand.
+
+For automatic photos, set all three to 1 and keep NativeUI=1 and ScooterBros=1.
+
+CONTROLS
+
+O / L3       Toggle the photo or cancel an active session.
+C / R3       Switch between performance and specs in Scooter Bros.
+Ctrl + O     Close the phone and keep your parked vehicle in view to retake.
+             A manual shot takes priority for that saved setup.
+
+Sit in another vehicle for comparison values. Shortcuts pause while renaming.
+Leave the menus and let the camera finish before reloading any ASI.
+The mod saves photos on this PC. Automatic photos use a temporary vehicle
+copy and may briefly change game time and weather, then restore them.
+
+DEUTSCH
+
+Für den Einzelspieler mit VODKA und ViceHook. Die Referenzumgebung nutzt
+VODKA 0.9.2 und ViceHook 0.3.4 mit separatem Overlay. Neue Fotos setzen
+die Windows-Fensteraufnahme voraus.
+
+1. Spiel schließen. Den mods-Ordner des VODKA-Profils öffnen.
+2. VehiclePreview.asi, VehiclePreview.ini und Localization\VehiclePreview
+   neben ViceHook.dll ablegen. Die Ordnerstruktur oben beibehalten.
+   Andere Mods und eigene Einstellungen beim Zusammenführen erhalten.
+3. Native Mods und ViceHook aktivieren. Bei Bedarf die Fotoeinstellungen
+   unten anpassen und dann den Story-Modus starten.
+
+ERSTE FOTOS
+Im Story-Modus stehen bleiben. Auf dem Handy Scooter Bros öffnen und ein
+gespeichertes Fahrzeug etwa eine halbe Sekunde markiert lassen. Die Liste
+bis zum Ende der Fotoserie offen lassen. Die Mod fotografiert fehlende oder
+veränderte Fahrzeuge automatisch. Du musst sie nicht einzeln auswählen.
+Bei fehlenden Fotos die Liste erneut öffnen. Die Werkstatt zeigt vorhandene
+Fotos und verwendet ihre eigenen Tasten für den Seitenwechsel.
+
+FOTOEINSTELLUNGEN
+Spiel schließen. In mods\VehiclePreview.ini unter [VehiclePreview] die
+passende Zeile ändern und das Spiel neu starten. Ausgehend vom Standard
+genügt jeweils eine Änderung. Gespeicherte Fotos bleiben auf dem PC.
+
+PreviewCamera=0  Keine Automatik. Vorhandene Fotos und Strg + O bleiben aktiv.
+GaragePhotos=0   Alle Aufnahmen aus, kein Fotorahmen. Die Werte bleiben sichtbar.
+Picture=0        Alle Aufnahmen aus. Vorhandene Fotos mit O / L3 einblenden.
+
+Für automatische Fotos alle drei Werte auf 1 setzen und NativeUI=1 sowie
+ScooterBros=1 beibehalten.
+
+BEDIENUNG
+
+O / L3       Foto ein- oder ausblenden oder laufende Fotoserie abbrechen.
+C / R3       In Scooter Bros zwischen Leistung und Fahrzeugdaten wechseln.
+Strg + O     Handy schließen und das geparkte Fahrzeug für ein neues Foto
+             im Bild halten. Die manuelle Aufnahme hat für diesen Stand Vorrang.
+
+Für den Vergleich in einem anderen Fahrzeug sitzen. Beim Umbenennen sind
+die Kürzel inaktiv. Vor einem ASI-Reload die Aufnahme und die Menüs beenden.
+Für die automatischen Aufnahmen verwendet die Mod eine Fahrzeugkopie.
+Uhrzeit und Wetter können sich kurz ändern und werden danach zurückgesetzt.
+
+FRANÇAIS
+
+Mode Histoire uniquement. La configuration de référence utilise VODKA 0.9.2
+et ViceHook 0.3.4 avec sa surcouche séparée. Les nouvelles photos nécessitent
+la capture de fenêtre de Windows.
+
+1. Fermez le jeu et ouvrez le dossier mods de votre profil VODKA.
+2. Placez VehiclePreview.asi, VehiclePreview.ini et Localization\VehiclePreview
+   à côté de ViceHook.dll, selon l’arborescence ci-dessus. Conservez les
+   fichiers des autres mods et vos réglages personnels.
+3. Activez les mods natifs et ViceHook. Si besoin, réglez les photos
+   ci-dessous avant de lancer le jeu.
+
+PREMIÈRES PHOTOS
+En mode Histoire, restez immobile. Ouvrez Scooter Bros sur le téléphone et
+gardez un véhicule sélectionné pendant une demi-seconde. Laissez la liste
+ouverte jusqu’à la fin de la série. Le mod photographie les véhicules modifiés
+ou sans photo. Inutile de les sélectionner un par un. Rouvrez la liste si des
+photos manquent. L’atelier affiche les photos existantes et conserve ses
+commandes pour changer de page.
+
+RÉGLAGES DES PHOTOS
+Fermez le jeu. Dans la section [VehiclePreview] de mods\VehiclePreview.ini,
+modifiez la ligne voulue puis relancez le jeu. Avec les réglages par défaut,
+un seul changement suffit. Les photos enregistrées restent sur ce PC.
+
+PreviewCamera=0  Arrêter les photos automatiques. Garder les photos et Ctrl + O.
+GaragePhotos=0   Couper toute capture et masquer le cadre. Garder les statistiques.
+Picture=0        Couper toute capture. Afficher les photos existantes avec O / L3.
+
+Pour les photos automatiques, remettez les trois valeurs à 1 et conservez
+NativeUI=1 et ScooterBros=1.
+
+COMMANDES
+
+O / L3       Afficher ou masquer la photo, ou interrompre la série.
+C / R3       Passer des performances aux caractéristiques dans Scooter Bros.
+Ctrl + O     Fermez le téléphone et gardez le véhicule garé dans le cadre.
+             La photo manuelle devient prioritaire pour cette configuration.
+
+Pour comparer, restez à bord d’un autre véhicule. Les raccourcis sont inactifs
+pendant la saisie du nom. Terminez la prise de vue et quittez les menus avant
+de recharger les ASI. La série automatique utilise une copie temporaire du
+véhicule et peut modifier puis rétablir l’heure et la météo.
+
+UNINSTALL / DEINSTALLATION / DÉSINSTALLATION
+
+Close the game and remove only the three VehiclePreview entries listed above.
+Spiel schließen und nur die drei oben genannten VehiclePreview-Einträge entfernen.
+Fermez le jeu et retirez uniquement les trois éléments VehiclePreview indiqués.
+Keep personal photos / Eigene Fotos sichern / Conservez vos photos personnelles
+%LOCALAPPDATA%\VehiclePreview\1.0.2.1\Garage\physical
+
+Languages / Sprachen / Langues    LOCALIZATION.md
+Credits / Lizenzhinweise / Crédits    NOTICES.txt
